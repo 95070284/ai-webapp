@@ -1,0 +1,86 @@
+[
+  {
+    "role": "system",
+    "content": "You are a helpful AI assistant who remembers past conversations."
+  },
+  {
+    "role": "user",
+    "content": "hello aap kya kar rahe ho"
+  },
+  {
+    "role": "assistant",
+    "content": "Mujhe yaad hai tumne bola: hello aap kya kar rahe ho"
+  },
+  {
+    "role": "user",
+    "content": "hello good afternoon"
+  },
+  {
+    "role": "assistant",
+    "content": "Mujhe yaad hai tumne bola: hello good afternoon"
+  },
+  {
+    "role": "user",
+    "content": "hello good afternoon"
+  },
+  {
+    "role": "assistant",
+    "content": "Mujhe yaad hai tumne bola: hello good afternoon"
+  },
+  {
+    "role": "user",
+    "content": "hello how r u"
+  },
+  {
+    "role": "assistant",
+    "content": "Mujhe yaad hai tumne bola: hello how r u"
+  },
+  {
+    "role": "user",
+    "content": "what are you doing now"
+  },
+  {
+    "role": "assistant",
+    "content": "Mujhe yaad hai tumne bola: what are you doing now"
+  },
+  {
+    "role": "user",
+    "content": "aapane khana kha liya"
+  },
+  {
+    "role": "assistant",
+    "content": "Mujhe yaad hai tumne bola: aapane khana kha liya"
+  },
+  {
+    "role": "user",
+    "content": "Aaj date 3 ka task pura hua"
+  },
+  {
+    "role": "assistant",
+    "content": "Mujhe yaad hai tumne bola: Aaj date 3 ka task pura hua"
+  },
+  {
+    "role": "user",
+    "content": "aaj ki sales Kaisi Rahegi"
+  },
+  {
+    "role": "assistant",
+    "content": "Mujhe yaad hai tumne bola: aaj ki sales Kaisi Rahegi"
+  },
+  {
+    "role": "user",
+    "content": "degree aap kya kar rahe ho"
+  },
+  {
+    "role": "assistant",
+    "content": "Mujhe yaad hai tumne bola: degree aap kya kar rahe ho"
+  },
+  {
+    "role": "user",
+    "content": "aaj ke liye itna Kafi hai"
+  },
+  {
+    "role": "assistant",
+    "content": "Mujhe yaad hai tumne bola: aaj ke liye itna Kafi hai"
+  }
+]

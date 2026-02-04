@@ -1,0 +1,23 @@
+#chat {
+    width: 360px;
+    height: 300px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    overflow-y: auto;
+    background: #f9f9f9;
+}
+
+.user {
+    background: #d1e7ff;
+    padding: 8px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    text-align: right;
+}
+
+.ai {
+    background: #e9ecef;
+    padding: 8px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
